@@ -115,6 +115,9 @@ Please submit reports through [GitHub Issues](https://github.com/WarWeasel98/One
 
 > [!WARNING]
 > OneWeather is an experimental root module. Unexpected behavior, launcher crashes and compatibility issues may occur. Use at your own risk.
+
+---
+
 ## ☕ Support Development
 
 OneWeather is a free passion project. Donations are never required or expected, but every contribution is genuinely appreciated and helps support continued development, new features and improvements.
@@ -124,7 +127,6 @@ OneWeather is a free passion project. Donations are never required or expected, 
 [![Support OneWeather](https://img.shields.io/badge/Support%20OneWeather-Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/Warweasel)
 
 </div>
----
 
 ## 🤖 Development Transparency
 

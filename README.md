@@ -1,3 +1,4 @@
+![Downloads](https://img.shields.io/github/downloads/WarWeasel98/OneWeather/total)
 OneWeather
 Experience the weather beyond your wallpaper.
 OneWeather is a dynamic weather visualization module designed specifically for Samsung One UI Home. It brings real world weather conditions directly into your home screen and app drawer through interactive environmental effects, dynamic particle physics and seamless weather transitions.
@@ -37,4 +38,3 @@ Samsung One UI Home
 Required
  Beta Testing
 OneWeather is currently under active development. Beta testers are encouraged to provide feedback regarding device compatibility, performance, battery consumption, visual effects and overall stability.
-![Downloads](https://img.shields.io/github/downloads/WarWeasel98/OneWeather/total)

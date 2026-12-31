@@ -37,3 +37,4 @@ Samsung One UI Home
 Required
  Beta Testing
 OneWeather is currently under active development. Beta testers are encouraged to provide feedback regarding device compatibility, performance, battery consumption, visual effects and overall stability.
+![Downloads](https://img.shields.io/github/downloads/WarWeasel98/OneWeather/total)

@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Плотность частиц</string>
+    <string name="density_experimental">Экспериментально</string>
+    <string name="density_warning">Возможны нагрев, быстрый разряд батареи, задержки и сбои главного экрана.</string>
+</resources>

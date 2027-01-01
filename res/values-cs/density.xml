@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Hustota částic</string>
+    <string name="density_experimental">Experimentální</string>
+    <string name="density_warning">Hrozí zahřívání, vyšší spotřeba baterie, zpomalení nebo pád domovské obrazovky.</string>
+</resources>

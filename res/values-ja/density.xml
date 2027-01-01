@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">粒子の密度</string>
+    <string name="density_experimental">試験的機能</string>
+    <string name="density_warning">発熱や電池消費の増加、動作の遅延、ホーム画面の強制終了が起こる可能性があります。</string>
+</resources>

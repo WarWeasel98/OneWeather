@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Vejr</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Indstillinger</string>
+    <string name="waiting_weather">Venter på vejr</string>
+    <string name="choose_city">Vælg by</string>
+    <string name="wind_prefix">Vind</string>
+    <string name="weather_source">Vejrkilde</string>
+    <string name="open_studio">Åbn Studio</string>
+    <string name="effects_count_18">18 effekter</string>
+    <string name="row_location">Placering</string>
+    <string name="row_about">Om OneWeather</string>
+    <string name="cancel">Annuller</string>
+    <string name="fx_0">Sne</string>
+    <string name="fx_1">Regn</string>
+    <string name="fx_2">Støv</string>
+    <string name="fx_3">Vind</string>
+    <string name="fx_4">Storm</string>
+    <string name="fx_5">Tornado</string>
+    <string name="fx_6">Sol</string>
+    <string name="fx_7">Delvis skyet</string>
+    <string name="fx_8">Overskyet</string>
+    <string name="fx_9">Tåge</string>
+    <string name="fx_10">Dis</string>
+    <string name="fx_11">Klar nat</string>
+    <string name="fx_12">Støvregn</string>
+    <string name="fx_13">Slud</string>
+    <string name="fx_14">Hagl</string>
+    <string name="fx_15">Snestorm</string>
+    <string name="fx_16">Isslag</string>
+    <string name="fx_17">Byger</string>
+</resources>

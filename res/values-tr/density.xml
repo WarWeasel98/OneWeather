@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Parçacık yoğunluğu</string>
+    <string name="density_experimental">Deneysel</string>
+    <string name="density_warning">Isınma, yüksek pil tüketimi, gecikme veya ana ekranın çökmesi görülebilir.</string>
+</resources>

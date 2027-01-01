@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Щільність частинок</string>
+    <string name="density_experimental">Експериментально</string>
+    <string name="density_warning">Можливі нагрівання, швидке розрядження, затримки та збої головного екрана.</string>
+</resources>

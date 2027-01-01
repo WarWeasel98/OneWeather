@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">מזג אוויר</string>
+    <string name="nav_studio">סטודיו</string>
+    <string name="nav_settings">הגדרות</string>
+    <string name="manual_preview">תצוגה ידנית</string>
+    <string name="waiting_weather">ממתין למזג אוויר</string>
+    <string name="choose_city">בחר עיר</string>
+    <string name="wind_prefix">רוח</string>
+    <string name="weather_source">מקור מזג אוויר</string>
+    <string name="open_studio">פתח סטודיו</string>
+    <string name="effects_count_18">18 אפקטים</string>
+    <string name="choose_effect">בחר אפקט</string>
+    <string name="sec_effects">אפקטים</string>
+    <string name="row_location">מיקום</string>
+    <string name="row_day_night">יום ולילה</string>
+    <string name="row_about">אודות OneWeather</string>
+    <string name="cancel">ביטול</string>
+    <string name="continue_label">המשך</string>
+    <string name="reset_label">איפוס</string>
+    <string name="fx_0">שלג</string>
+    <string name="fx_1">גשם</string>
+    <string name="fx_2">אבק</string>
+    <string name="fx_3">רוח</string>
+    <string name="fx_4">סופה</string>
+    <string name="fx_5">טורנדו</string>
+    <string name="fx_6">שמשי</string>
+    <string name="fx_7">מעונן חלקית</string>
+    <string name="fx_8">מעונן</string>
+    <string name="fx_9">ערפל</string>
+    <string name="fx_10">אובך</string>
+    <string name="fx_11">לילה בהיר</string>
+    <string name="fx_12">טפטוף</string>
+    <string name="fx_13">שלג מעורב</string>
+    <string name="fx_14">ברד</string>
+    <string name="fx_15">סופת שלגים</string>
+    <string name="fx_16">גשם קופא</string>
+    <string name="fx_17">ממטרים</string>
+</resources>

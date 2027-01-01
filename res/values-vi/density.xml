@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Mật độ hạt</string>
+    <string name="density_experimental">Thử nghiệm</string>
+    <string name="density_warning">Có thể gây nóng máy, hao pin, giật hoặc treo màn hình chính.</string>
+</resources>

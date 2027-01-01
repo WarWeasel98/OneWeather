@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">צפיפות חלקיקים</string>
+    <string name="density_experimental">ניסיוני</string>
+    <string name="density_warning">ייתכנו התחממות, צריכת סוללה מוגברת, האטה או קריסה של מסך הבית.</string>
+</resources>

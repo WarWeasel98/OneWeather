@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Partikeldichte</string>
+    <string name="density_experimental">Experimentell</string>
+    <string name="density_warning">Wärmeentwicklung, höherer Akkuverbrauch, Ruckler und Abstürze des Startbildschirms sind möglich.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Gęstość cząstek</string>
+    <string name="density_experimental">Eksperymentalne</string>
+    <string name="density_warning">Możliwe nagrzewanie, szybsze zużycie baterii, opóźnienia lub awaria ekranu głównego.</string>
+</resources>

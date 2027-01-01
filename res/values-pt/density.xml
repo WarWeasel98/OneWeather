@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Densidade de partículas</string>
+    <string name="density_experimental">Experimental</string>
+    <string name="density_warning">Pode causar aquecimento, maior consumo de bateria, lentidão ou falhas na tela inicial.</string>
+</resources>

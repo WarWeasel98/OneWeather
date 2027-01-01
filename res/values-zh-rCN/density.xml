@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">粒子密度</string>
+    <string name="density_experimental">实验性</string>
+    <string name="density_warning">可能导致发热、耗电增加、卡顿或主屏幕崩溃。</string>
+</resources>

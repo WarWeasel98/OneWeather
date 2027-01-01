@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Cuaca</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="manual_preview">Pratinjau manual</string>
+    <string name="waiting_weather">Menunggu cuaca</string>
+    <string name="choose_city">Pilih kota</string>
+    <string name="wind_prefix">Angin</string>
+    <string name="weather_source">Sumber cuaca</string>
+    <string name="open_studio">Buka Studio</string>
+    <string name="effects_count_18">18 efek</string>
+    <string name="choose_effect">Pilih efek</string>
+    <string name="sec_effects">Efek</string>
+    <string name="row_location">Lokasi</string>
+    <string name="row_day_night">Siang &amp; malam</string>
+    <string name="row_about">Tentang OneWeather</string>
+    <string name="cancel">Batal</string>
+    <string name="continue_label">Lanjutkan</string>
+    <string name="reset_label">Reset</string>
+    <string name="fx_0">Salju</string>
+    <string name="fx_1">Hujan</string>
+    <string name="fx_2">Debu</string>
+    <string name="fx_3">Angin</string>
+    <string name="fx_4">Badai</string>
+    <string name="fx_5">Tornado</string>
+    <string name="fx_6">Cerah</string>
+    <string name="fx_7">Berawan sebagian</string>
+    <string name="fx_8">Mendung</string>
+    <string name="fx_9">Kabut</string>
+    <string name="fx_10">Kabut asap</string>
+    <string name="fx_11">Malam cerah</string>
+    <string name="fx_12">Gerimis</string>
+    <string name="fx_13">Hujan salju</string>
+    <string name="fx_14">Hujan es</string>
+    <string name="fx_15">Badai salju</string>
+    <string name="fx_16">Hujan beku</string>
+    <string name="fx_17">Hujan deras</string>
+</resources>

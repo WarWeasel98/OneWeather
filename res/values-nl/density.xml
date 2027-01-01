@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Deeltjesdichtheid</string>
+    <string name="density_experimental">Experimenteel</string>
+    <string name="density_warning">Kans op warmte, hoger batterijverbruik, vertraging of vastlopen van het startscherm.</string>
+</resources>

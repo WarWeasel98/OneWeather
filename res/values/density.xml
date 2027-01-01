@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Particle density</string>
+    <string name="density_experimental">Experimental</string>
+    <string name="density_warning">Higher heat, battery drain, lag or Home crashes are possible.</string>
+</resources>

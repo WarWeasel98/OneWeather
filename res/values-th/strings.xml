@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">อากาศ</string>
+    <string name="nav_studio">สตูดิโอ</string>
+    <string name="nav_settings">ตั้งค่า</string>
+    <string name="waiting_weather">รอข้อมูลอากาศ</string>
+    <string name="choose_city">เลือกเมือง</string>
+    <string name="wind_prefix">ลม</string>
+    <string name="weather_source">แหล่งข้อมูลอากาศ</string>
+    <string name="open_studio">เปิดสตูดิโอ</string>
+    <string name="effects_count_18">18 เอฟเฟกต์</string>
+    <string name="row_location">ตำแหน่ง</string>
+    <string name="row_about">เกี่ยวกับ OneWeather</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="fx_0">หิมะ</string>
+    <string name="fx_1">ฝน</string>
+    <string name="fx_2">ฝุ่น</string>
+    <string name="fx_3">ลม</string>
+    <string name="fx_4">พายุ</string>
+    <string name="fx_5">ทอร์นาโด</string>
+    <string name="fx_6">แดดจัด</string>
+    <string name="fx_7">มีเมฆบางส่วน</string>
+    <string name="fx_8">เมฆมาก</string>
+    <string name="fx_9">หมอก</string>
+    <string name="fx_10">หมอกควัน</string>
+    <string name="fx_11">กลางคืนแจ่มใส</string>
+    <string name="fx_12">ฝนปรอย</string>
+    <string name="fx_13">ลูกเห็บปนหิมะ</string>
+    <string name="fx_14">ลูกเห็บ</string>
+    <string name="fx_15">พายุหิมะ</string>
+    <string name="fx_16">ฝนเยือกแข็ง</string>
+    <string name="fx_17">ฝนตกเป็นช่วง</string>
+</resources>

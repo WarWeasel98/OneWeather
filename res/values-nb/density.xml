@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Partikkeltetthet</string>
+    <string name="density_experimental">Eksperimentell</string>
+    <string name="density_warning">Kan føre til varme, økt batteribruk, treghet eller krasj på startskjermen.</string>
+</resources>

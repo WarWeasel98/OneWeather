@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">كثافة الجسيمات</string>
+    <string name="density_experimental">تجريبي</string>
+    <string name="density_warning">قد ترتفع الحرارة ويزيد استهلاك البطارية وقد تتباطأ الشاشة الرئيسية أو تتعطل.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Kepadatan partikel</string>
+    <string name="density_experimental">Eksperimental</string>
+    <string name="density_warning">Ponsel dapat memanas, baterai lebih boros, dan layar utama bisa melambat atau berhenti.</string>
+</resources>

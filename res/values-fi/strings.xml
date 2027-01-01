@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Sää</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Asetukset</string>
+    <string name="waiting_weather">Odotetaan säätä</string>
+    <string name="choose_city">Valitse kaupunki</string>
+    <string name="wind_prefix">Tuuli</string>
+    <string name="weather_source">Säälähde</string>
+    <string name="open_studio">Avaa Studio</string>
+    <string name="effects_count_18">18 tehostetta</string>
+    <string name="row_location">Sijainti</string>
+    <string name="row_about">Tietoja OneWeatherista</string>
+    <string name="cancel">Peruuta</string>
+    <string name="fx_0">Lumi</string>
+    <string name="fx_1">Sade</string>
+    <string name="fx_2">Pöly</string>
+    <string name="fx_3">Tuuli</string>
+    <string name="fx_4">Myrsky</string>
+    <string name="fx_5">Tornado</string>
+    <string name="fx_6">Aurinkoista</string>
+    <string name="fx_7">Puolipilvistä</string>
+    <string name="fx_8">Pilvistä</string>
+    <string name="fx_9">Sumu</string>
+    <string name="fx_10">Usva</string>
+    <string name="fx_11">Selkeä yö</string>
+    <string name="fx_12">Tihkusade</string>
+    <string name="fx_13">Räntä</string>
+    <string name="fx_14">Raekuuro</string>
+    <string name="fx_15">Lumimyrsky</string>
+    <string name="fx_16">Jäätävä sade</string>
+    <string name="fx_17">Kuurot</string>
+</resources>

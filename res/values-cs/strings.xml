@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Počasí</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Nastavení</string>
+    <string name="waiting_weather">Čekání na počasí</string>
+    <string name="choose_city">Vyberte město</string>
+    <string name="wind_prefix">Vítr</string>
+    <string name="weather_source">Zdroj počasí</string>
+    <string name="open_studio">Otevřít Studio</string>
+    <string name="effects_count_18">18 efektů</string>
+    <string name="row_location">Poloha</string>
+    <string name="row_about">O aplikaci OneWeather</string>
+    <string name="cancel">Zrušit</string>
+    <string name="fx_0">Sníh</string>
+    <string name="fx_1">Déšť</string>
+    <string name="fx_2">Prach</string>
+    <string name="fx_3">Vítr</string>
+    <string name="fx_4">Bouřka</string>
+    <string name="fx_5">Tornádo</string>
+    <string name="fx_6">Slunečno</string>
+    <string name="fx_7">Polojasno</string>
+    <string name="fx_8">Zataženo</string>
+    <string name="fx_9">Mlha</string>
+    <string name="fx_10">Opar</string>
+    <string name="fx_11">Jasná noc</string>
+    <string name="fx_12">Mrholení</string>
+    <string name="fx_13">Sníh s deštěm</string>
+    <string name="fx_14">Kroupy</string>
+    <string name="fx_15">Sněhová bouře</string>
+    <string name="fx_16">Mrznoucí déšť</string>
+    <string name="fx_17">Přeháňky</string>
+</resources>

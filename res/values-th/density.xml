@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">ความหนาแน่นของอนุภาค</string>
+    <string name="density_experimental">ทดลอง</string>
+    <string name="density_warning">เครื่องอาจร้อน แบตเตอรี่หมดเร็ว เกิดอาการหน่วงหรือหน้าจอหลักขัดข้อง</string>
+</resources>

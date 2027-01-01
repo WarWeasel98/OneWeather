@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">कणों का घनत्व</string>
+    <string name="density_experimental">प्रायोगिक</string>
+    <string name="density_warning">फ़ोन गर्म हो सकता है, बैटरी तेज़ी से घट सकती है और होम स्क्रीन धीमी या क्रैश हो सकती है।</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Densitatea particulelor</string>
+    <string name="density_experimental">Experimental</string>
+    <string name="density_warning">Poate cauza încălzire, consum ridicat, întârzieri sau blocarea ecranului principal.</string>
+</resources>

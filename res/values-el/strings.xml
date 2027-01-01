@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Καιρός</string>
+    <string name="nav_studio">Στούντιο</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+    <string name="waiting_weather">Αναμονή καιρού</string>
+    <string name="choose_city">Επιλέξτε πόλη</string>
+    <string name="wind_prefix">Άνεμος</string>
+    <string name="weather_source">Πηγή καιρού</string>
+    <string name="open_studio">Άνοιγμα Στούντιο</string>
+    <string name="effects_count_18">18 εφέ</string>
+    <string name="row_location">Τοποθεσία</string>
+    <string name="row_about">Σχετικά με το OneWeather</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="fx_0">Χιόνι</string>
+    <string name="fx_1">Βροχή</string>
+    <string name="fx_2">Σκόνη</string>
+    <string name="fx_3">Άνεμος</string>
+    <string name="fx_4">Καταιγίδα</string>
+    <string name="fx_5">Ανεμοστρόβιλος</string>
+    <string name="fx_6">Ηλιοφάνεια</string>
+    <string name="fx_7">Μερική συννεφιά</string>
+    <string name="fx_8">Συννεφιά</string>
+    <string name="fx_9">Ομίχλη</string>
+    <string name="fx_10">Καταχνιά</string>
+    <string name="fx_11">Καθαρή νύχτα</string>
+    <string name="fx_12">Ψιλόβροχο</string>
+    <string name="fx_13">Χιονόνερο</string>
+    <string name="fx_14">Χαλάζι</string>
+    <string name="fx_15">Χιονοθύελλα</string>
+    <string name="fx_16">Παγωμένη βροχή</string>
+    <string name="fx_17">Μπόρες</string>
+</resources>

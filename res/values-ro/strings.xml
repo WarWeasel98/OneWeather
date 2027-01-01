@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Vreme</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Setări</string>
+    <string name="waiting_weather">Se așteaptă vremea</string>
+    <string name="choose_city">Alege un oraș</string>
+    <string name="wind_prefix">Vânt</string>
+    <string name="weather_source">Sursă meteo</string>
+    <string name="open_studio">Deschide Studio</string>
+    <string name="effects_count_18">18 efecte</string>
+    <string name="row_location">Locație</string>
+    <string name="row_about">Despre OneWeather</string>
+    <string name="cancel">Anulează</string>
+    <string name="fx_0">Zăpadă</string>
+    <string name="fx_1">Ploaie</string>
+    <string name="fx_2">Praf</string>
+    <string name="fx_3">Vânt</string>
+    <string name="fx_4">Furtună</string>
+    <string name="fx_5">Tornadă</string>
+    <string name="fx_6">Însorit</string>
+    <string name="fx_7">Parțial noros</string>
+    <string name="fx_8">Înnorat</string>
+    <string name="fx_9">Ceață</string>
+    <string name="fx_10">Pâclă</string>
+    <string name="fx_11">Noapte senină</string>
+    <string name="fx_12">Burniță</string>
+    <string name="fx_13">Lapoviță</string>
+    <string name="fx_14">Grindină</string>
+    <string name="fx_15">Viscol</string>
+    <string name="fx_16">Ploaie înghețată</string>
+    <string name="fx_17">Averse</string>
+</resources>

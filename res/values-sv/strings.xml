@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Väder</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Inställningar</string>
+    <string name="manual_preview">Manuell förhandsvisning</string>
+    <string name="waiting_weather">Väntar på väder</string>
+    <string name="choose_city">Välj stad</string>
+    <string name="wind_prefix">Vind</string>
+    <string name="weather_source">Väderkälla</string>
+    <string name="open_studio">Öppna Studio</string>
+    <string name="effects_count_18">18 effekter</string>
+    <string name="row_location">Plats</string>
+    <string name="row_about">Om OneWeather</string>
+    <string name="cancel">Avbryt</string>
+    <string name="fx_0">Snö</string>
+    <string name="fx_1">Regn</string>
+    <string name="fx_2">Damm</string>
+    <string name="fx_3">Vind</string>
+    <string name="fx_4">Storm</string>
+    <string name="fx_5">Tornado</string>
+    <string name="fx_6">Soligt</string>
+    <string name="fx_7">Delvis molnigt</string>
+    <string name="fx_8">Mulet</string>
+    <string name="fx_9">Dimma</string>
+    <string name="fx_10">Dis</string>
+    <string name="fx_11">Klar natt</string>
+    <string name="fx_12">Duggregn</string>
+    <string name="fx_13">Snöblandat regn</string>
+    <string name="fx_14">Hagel</string>
+    <string name="fx_15">Snöstorm</string>
+    <string name="fx_16">Underkylt regn</string>
+    <string name="fx_17">Skurar</string>
+</resources>

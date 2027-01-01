@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Densité des particules</string>
+    <string name="density_experimental">Expérimental</string>
+    <string name="density_warning">Risque de chauffe, de décharge rapide, de lenteurs ou de plantage de l’écran d’accueil.</string>
+</resources>

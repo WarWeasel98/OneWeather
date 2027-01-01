@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Partikeltæthed</string>
+    <string name="density_experimental">Eksperimentel</string>
+    <string name="density_warning">Kan give varme, øget batteriforbrug, forsinkelse og nedbrud på startskærmen.</string>
+</resources>

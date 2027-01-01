@@ -1,0 +1,5 @@
+<resources>
+    <string name="density_title">Densità particelle</string>
+    <string name="density_experimental">Sperimentale</string>
+    <string name="density_warning">Possibili surriscaldamento, consumo elevato, rallentamenti o arresti della schermata Home.</string>
+</resources>

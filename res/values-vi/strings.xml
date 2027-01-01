@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_weather">Thời tiết</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="manual_preview">Xem trước thủ công</string>
+    <string name="waiting_weather">Đang chờ thời tiết</string>
+    <string name="choose_city">Chọn thành phố</string>
+    <string name="wind_prefix">Gió</string>
+    <string name="weather_source">Nguồn thời tiết</string>
+    <string name="open_studio">Mở Studio</string>
+    <string name="effects_count_18">18 hiệu ứng</string>
+    <string name="choose_effect">Chọn hiệu ứng</string>
+    <string name="sec_effects">Hiệu ứng</string>
+    <string name="row_location">Vị trí</string>
+    <string name="row_day_night">Ngày &amp; đêm</string>
+    <string name="row_about">Giới thiệu OneWeather</string>
+    <string name="cancel">Hủy</string>
+    <string name="continue_label">Tiếp tục</string>
+    <string name="reset_label">Đặt lại</string>
+    <string name="fx_0">Tuyết</string>
+    <string name="fx_1">Mưa</string>
+    <string name="fx_2">Bụi</string>
+    <string name="fx_3">Gió</string>
+    <string name="fx_4">Bão</string>
+    <string name="fx_5">Lốc xoáy</string>
+    <string name="fx_6">Nắng</string>
+    <string name="fx_7">Ít mây</string>
+    <string name="fx_8">U ám</string>
+    <string name="fx_9">Sương mù</string>
+    <string name="fx_10">Mù khô</string>
+    <string name="fx_11">Đêm quang</string>
+    <string name="fx_12">Mưa phùn</string>
+    <string name="fx_13">Mưa tuyết</string>
+    <string name="fx_14">Mưa đá</string>
+    <string name="fx_15">Bão tuyết</string>
+    <string name="fx_16">Mưa băng</string>
+    <string name="fx_17">Mưa rào</string>
+</resources>

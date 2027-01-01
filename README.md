@@ -5,7 +5,7 @@
 ### Experience the weather beyond your wallpaper.
 
 ![Downloads](https://img.shields.io/github/downloads/WarWeasel98/OneWeather/total?style=for-the-badge&color=3498db)
-![Version](https://img.shields.io/badge/Version-1.1.8-8E44AD?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.1.13-8E44AD?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)
 ![Root](https://img.shields.io/badge/Root-Required-red?style=for-the-badge)
 
